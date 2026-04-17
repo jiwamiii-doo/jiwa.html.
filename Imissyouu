@@ -1,10 +1,17 @@
-#include<iostream>
-using namespace std;
+<!DOCTYPE html>
+<html>
+<head>
+    <title>I Miss You</title>
+</head>
+<body>
 
-int main()
-{
-    for (int i = 1; i <= 100; i++) {
-        cout << i << ". I miss you" << endl;
+<h2>I miss you 💚</h2>
+
+<script>
+    for (let i = 1; i <= 100; i++) {
+        document.write(i + ". I miss you<br>");
     }
-    return 0;
-}
+</script>
+
+</body>
+</html>
